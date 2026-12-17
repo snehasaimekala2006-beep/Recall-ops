@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "band": {
+      "command": "uvx",
+      "args": ["band-mcp"],
+      "env": {
+        "BAND_API_KEY": "${BAND_API_KEY}",
+        "BAND_API_URL": "https://app.band.ai"
+      }
+    }
+  }
+}
